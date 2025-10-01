@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Web Avanzada</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007bff, #00c6ff);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: #333;
+    }
+
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background: #555;
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Tarjetas de servicios */
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      margin: 1rem 0 0.5rem;
+      color: #007bff;
+    }
+
+    .btn {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    /* Pie de página */
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer .social a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: color 0.3s;
+    }
+
+    footer .social a:hover {
+      color: #00c6ff;
+    }
+
+    /* Responsividad */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      nav a {
+        padding: 0.7rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mi Página Web Avanzada</h1>
+    <p>Diseñada con HTML, CSS y JavaScript</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Acerca de</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <main>
+    <h2 style="text-align:center;">Nuestros Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Servicio 1">
+        <h3>Diseño Web</h3>
+        <p>Creación de páginas web modernas y responsivas para tu negocio.</p>
+        <button class="btn" onclick="mostrarMensaje('Diseño Web')">Más info</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Servicio 2">
+        <h3>Marketing Digital</h3>
+        <p>Impulsa tu marca en redes sociales y motores de búsqueda.</p>
+        <button class="btn" onclick="mostrarMensaje('Marketing Digital')">Más info</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Servicio 3">
+        <h3>Soporte Técnico</h3>
+        <p>Asistencia en línea y mantenimiento de sistemas informáticos.</p>
+        <button class="btn" onclick="mostrarMensaje('Soporte Técnico')">Más info</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Página Web | Todos los derechos reservados</p>
+    <div class="social">
+      <a href="#">🌐</a>
+      <a href="#">📘</a>
+      <a href="#">📸</a>
+    </div>
+  </footer>
+
+  <script>
+    function mostrarMensaje(servicio) {
+      alert("Has solicitado más información sobre: " + servicio);
+    }
+  </script>
+</body>
+</html>
